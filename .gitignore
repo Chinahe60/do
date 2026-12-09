@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+backend/.venv/
+
+# 运行时数据（首次启动自动重建）
+backend/data/library.db
+backend/data/library.db-*
+backend/data/uploads/
+backend/data/ebooks/
+
+# 环境变量（含大模型 Key，禁止提交）
+.env
+backend/.env
+!.env.example
+
+# 前端依赖
+node_modules/
+admin/node_modules/
+mobile/node_modules/
+
+# 构建产物（体积大，克隆后执行 重建前端.bat 生成）
+admin/dist/
+mobile/dist/
+
+# 杂项
+.DS_Store
+Thumbs.db
+*.log
