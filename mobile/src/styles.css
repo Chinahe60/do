@@ -1,0 +1,63 @@
+:root {
+  --paper: #f7f2e7;
+  --card: #fffdf8;
+  --ink: #26221c;
+  --muted: #8d8677;
+  --green: #2f6b55;
+  --green-deep: #234c3d;
+  --gold: #c9a227;
+  --line: #e8e0ce;
+  --danger: #b94b35;
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+html, body, #app { height: 100%; margin: 0; }
+
+body {
+  font-family: "PingFang SC", "Microsoft YaHei", "Source Han Sans SC", sans-serif;
+  color: var(--ink);
+  background: #ece6d8;
+}
+
+#app {
+  max-width: 480px;
+  margin: 0 auto;
+  background: var(--paper);
+  min-height: 100%;
+  position: relative;
+  box-shadow: 0 0 40px rgba(38, 34, 28, 0.12);
+}
+
+button { font-family: inherit; }
+
+.page {
+  padding: 0 18px 96px;
+}
+
+.sheet {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  background: #f0ebdd;
+  color: #7a7263;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 26px 0 12px;
+}
+
+.section-title { font-size: 17px; font-weight: 700; letter-spacing: 0.5px; }
+.section-more { font-size: 12px; color: var(--muted); }

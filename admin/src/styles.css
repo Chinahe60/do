@@ -1,0 +1,65 @@
+:root {
+  --ink: #1e2b26;
+  --green: #2f6b55;
+  --green-soft: #e8f1ec;
+  --gold: #c19a4b;
+  --paper: #f6f4ee;
+  --line: #e6e3da;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #app {
+  height: 100%;
+  margin: 0;
+  font-family: "PingFang SC", "Microsoft YaHei", "Source Han Sans SC", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.el-button--primary {
+  --el-button-bg-color: var(--green);
+  --el-button-border-color: var(--green);
+  --el-button-hover-bg-color: #3a7d64;
+  --el-button-hover-border-color: #3a7d64;
+}
+
+:root {
+  --el-color-primary: #2f6b55;
+}
+
+.page-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px 24px;
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 30px rgba(31, 59, 44, 0.05);
+}
+
+.page-title {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.page-sub {
+  color: #8a8f88;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.cover-fallback {
+  width: 42px;
+  height: 56px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 11px;
+  line-height: 1.2;
+  padding: 4px;
+  text-align: center;
+  overflow: hidden;
+  background: linear-gradient(150deg, #2f6b55, #6d9583);
+}
