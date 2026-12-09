@@ -234,4 +234,17 @@ input { width: 100%; margin-top: 6px; height: 38px; border-radius: 8px; border: 
 .primary { border: none; background: var(--green); color: #fdf8ec; }
 
 .logout { text-align: center; font-size: 12.5px; color: #8d8677; margin-top: 30px; }
+
+@media (min-width: 960px) {
+  .mine { max-width: 1000px; margin: 0 auto; padding: 30px 32px 56px; }
+  .profile { gap: 18px; }
+  .avatar { width: 62px; height: 62px; font-size: 24px; }
+  .name { font-size: 21px; }
+  .sub { font-size: 12.5px; }
+  .stats { margin-top: 20px; padding: 18px 10px; }
+  .stat b { font-size: 24px; }
+  .list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .fav-grid { grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .modal { width: 380px; }
+}
 </style>

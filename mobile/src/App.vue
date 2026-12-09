@@ -1,13 +1,13 @@
 <template>
   <div class="app-shell">
-    <router-view />
-
     <nav v-if="showTab" class="tabbar">
       <router-link v-for="tab in tabs" :key="tab.path" :to="tab.path" class="tab" active-class="on">
         <span class="icon" v-html="tab.icon"></span>
         <span class="label">{{ tab.label }}</span>
       </router-link>
     </nav>
+
+    <router-view />
 
     <transition name="fade">
       <div v-if="toast" class="toast">{{ toast }}</div>
@@ -110,4 +110,35 @@ const showTab = computed(() => !route.path.startsWith('/read') && !route.path.st
 
 .fade-enter-active, .fade-leave-active { transition: opacity 0.2s; }
 .fade-enter-from, .fade-leave-to { opacity: 0; }
+
+/* ---- 桌面端（电脑）导航：顶部横向栏 ---- */
+@media (min-width: 960px) {
+  .tabbar {
+    position: sticky;
+    top: 0;
+    bottom: auto;
+    left: auto;
+    transform: none;
+    max-width: none;
+    height: 60px;
+    justify-content: center;
+    gap: 4px;
+    border-top: none;
+    border-bottom: 1px solid var(--line);
+    background: rgba(255, 253, 248, 0.92);
+    padding: 0 24px;
+  }
+  .tab {
+    flex: 0 0 auto;
+    flex-direction: row;
+    gap: 7px;
+    padding: 0 20px;
+    font-size: 13.5px;
+    border-radius: 10px;
+  }
+  .tab:hover { background: #f2ecdf; }
+  .tab.on { background: #eaf0e9; }
+  .icon, .icon :deep(svg) { width: 18px; height: 18px; }
+  .toast { bottom: 32px; }
+}
 </style>

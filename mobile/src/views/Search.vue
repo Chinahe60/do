@@ -259,4 +259,14 @@ input::placeholder { color: #b2aa98; }
 .empty-hint { font-size: 11px; color: #b2aa98; margin-top: 6px; }
 
 .more { text-align: center; font-size: 11px; color: #b2aa98; margin-top: 18px; }
+
+@media (min-width: 960px) {
+  .search-page { max-width: 1120px; margin: 0 auto; padding: 28px 32px 56px; }
+  h2 { font-size: 26px; }
+  .bar { max-width: 720px; }
+  .chips { flex-wrap: wrap; }
+  .results { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 20px; }
+  .result { padding: 14px; }
+  .ai-guide { max-width: 760px; }
+}
 </style>

@@ -221,4 +221,25 @@ h1 { font-size: 26px; margin: 6px 0 0; letter-spacing: 3px; font-weight: 700; }
 .hot-count { font-size: 11px; color: var(--muted); }
 
 .footer-note { text-align: center; font-size: 11px; color: #b2aa98; margin-top: 30px; letter-spacing: 1px; }
+
+@media (min-width: 960px) {
+  .home { max-width: 1120px; margin: 0 auto; padding: 30px 32px 56px; }
+  h1 { font-size: 30px; }
+  .quick { gap: 16px; margin-top: 22px; }
+  .quick-card.dark { padding: 18px 22px; }
+  .rec-scroll {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 18px;
+    overflow: visible;
+    padding: 6px 2px 14px;
+  }
+  .rec-card { width: auto; display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .rec-reason { align-self: stretch; }
+  .rec-title { font-size: 13.5px; height: auto; }
+  .skeleton-card { width: 150px; }
+  .cat-grid { grid-template-columns: repeat(6, 1fr); gap: 14px; }
+  .cat-card { padding: 14px; }
+  .hot-list { padding: 8px 22px; }
+}
 </style>

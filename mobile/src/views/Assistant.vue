@@ -162,5 +162,30 @@ button {
   background: var(--green); color: #fdf8ec; font-size: 13px;
 }
 button:disabled { opacity: 0.6; }
+
+@media (min-width: 960px) {
+  .assistant {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 34px 32px 40px;
+    min-height: calc(100vh - 61px);
+    display: flex;
+    flex-direction: column;
+  }
+  h2 { font-size: 26px; }
+  .quick-chips { flex-wrap: wrap; }
+  .bubble { max-width: 78%; font-size: 13.5px; }
+  .input-bar {
+    position: static;
+    transform: none;
+    max-width: none;
+    margin-top: auto;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--card);
+    backdrop-filter: none;
+  }
+}
 </style>
 

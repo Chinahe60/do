@@ -198,4 +198,19 @@ onMounted(load)
 .sim-card { width: 88px; flex-shrink: 0; }
 .sim-title { font-size: 12px; font-weight: 600; margin-top: 8px; line-height: 1.35; height: 32px; overflow: hidden; }
 .sim-reason { font-size: 10px; color: #8a7a4f; margin-top: 4px; }
+
+@media (min-width: 960px) {
+  .detail { max-width: 900px; margin: 0 auto; padding: 26px 32px 60px; }
+  .nav-title { font-size: 16px; }
+  .hero { margin-top: 24px; padding: 26px 24px; gap: 26px; }
+  .hero-info h2 { font-size: 26px; }
+  .author { font-size: 14px; }
+  .actions { max-width: 520px; }
+  .actions button { height: 48px; }
+  .info { margin-top: 22px; padding: 10px 22px; }
+  .info-row { font-size: 13px; padding: 13px 0; }
+  .desc { margin-top: 12px; padding: 22px 24px; line-height: 2; }
+  .similar { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; overflow: visible; }
+  .sim-card { width: auto; }
+}
 </style>

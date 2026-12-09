@@ -101,4 +101,14 @@ input:focus { border-color: rgba(47, 107, 85, 0.45); }
 }
 .primary:disabled { opacity: 0.7; }
 .hint { text-align: center; font-size: 11px; color: #a79f8e; margin-top: 14px; }
+
+@media (min-width: 960px) {
+  .login { min-height: 100vh; padding: 0 18px 40px; }
+  .nav { max-width: 420px; margin: 0 auto; padding-top: 18px; }
+  .hero { padding: 56px 0 30px; }
+  .seal { width: 66px; height: 66px; font-size: 28px; }
+  .brand { font-size: 22px; }
+  .tabs, .form, .hint { max-width: 420px; margin-left: auto; margin-right: auto; }
+  .form { padding: 24px 22px; }
+}
 </style>

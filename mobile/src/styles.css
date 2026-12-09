@@ -61,3 +61,15 @@ button { font-family: inherit; }
 
 .section-title { font-size: 17px; font-weight: 700; letter-spacing: 0.5px; }
 .section-more { font-size: 12px; color: var(--muted); }
+
+/* ---- 桌面端（电脑）基础版式 ---- */
+@media (min-width: 960px) {
+  body { background: #e6e0d2; }
+  #app {
+    max-width: 1240px;
+    min-height: 100vh;
+    border-radius: 0;
+    box-shadow: 0 0 60px rgba(38, 34, 28, 0.1);
+  }
+}
+

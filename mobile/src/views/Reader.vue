@@ -196,4 +196,14 @@ onBeforeUnmount(() => {
 .dots span.on { background: var(--green); }
 
 .tip { text-align: center; font-size: 10px; color: #aaa290; padding: 0 0 22px; }
+
+@media (min-width: 960px) {
+  .reader { min-height: 100vh; }
+  .rhead { max-width: 820px; margin: 0 auto; width: 100%; padding: 22px 0 12px; }
+  .progress { max-width: 820px; margin: 0 auto; width: 100%; }
+  .paper { max-width: 780px; margin: 20px auto 0; padding: 40px 56px 70px; }
+  .page p { font-size: 15px; line-height: 2.15; }
+  .pager { max-width: 820px; margin: 0 auto; width: 100%; padding: 18px 0 8px; }
+  .tip { padding-bottom: 26px; }
+}
 </style>
